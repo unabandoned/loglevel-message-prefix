@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.1.4](https://github.com/unabandoned/loglevel-message-prefix/compare/loglevel-message-prefix-v3.1.3...loglevel-message-prefix-v3.1.4) (2026-12-19)
+
+
+### Dependencies & maintenance
+
+* **deps:** update unabandoned/.github action to v1.3.15 ([#17](https://github.com/unabandoned/loglevel-message-prefix/issues/17)) ([ff74f78](https://github.com/unabandoned/loglevel-message-prefix/commit/ff74f78e8cafe8f169103a052d1e031ff5ebbd30))
+* **deps:** update unabandoned/.github action to v1.3.16 ([#19](https://github.com/unabandoned/loglevel-message-prefix/issues/19)) ([6172dbf](https://github.com/unabandoned/loglevel-message-prefix/commit/6172dbf22e6aefbc45dc2817e5b40aeb07a6b8be))
+
 ## [3.1.3](https://github.com/unabandoned/loglevel-message-prefix/compare/loglevel-message-prefix-v3.1.2...loglevel-message-prefix-v3.1.3) (2026-12-11)
 
 
